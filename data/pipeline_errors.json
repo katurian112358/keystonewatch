@@ -3,149 +3,173 @@
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/f619eb4d-d296-46b9-af60-12f33d90e6e0",
     "error": "404 Client Error: Not Found for url: https://www.pahouse.com/Error/404",
-    "timestamp": "2026-12-02T03:52:59.744097"
+    "timestamp": "2026-12-03T08:36:34.106742"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e12dc574-f19b-4c9c-9a30-42b68371ea4a",
     "error": "no website URL",
-    "timestamp": "2026-12-02T03:53:02.220089"
+    "timestamp": "2026-12-03T08:36:36.266829"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/9b9857aa-5fad-4678-a4f9-7e40bc642f64",
     "error": "429 Client Error: Too Many Requests for url: https://www.rephumble.com/",
-    "timestamp": "2026-12-02T03:54:01.714953"
+    "timestamp": "2026-12-03T08:36:53.521599"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e17c51da-556e-4afe-aad4-137ee3a0881e",
     "error": "429 Client Error: Too Many Requests for url: https://www.pahousegop.com/",
-    "timestamp": "2026-12-02T03:54:40.365536"
+    "timestamp": "2026-12-03T08:37:15.036664"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/fb4a0115-dd63-4e25-8d36-0ea6afc55faf",
     "error": "429 Client Error: Too Many Requests for url: https://www.repbrewer.com/",
-    "timestamp": "2026-12-02T03:55:23.193111"
+    "timestamp": "2026-12-03T08:37:42.640386"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
     "error": "429 Client Error: Too Many Requests for url: https://www.repdavidrowe.com/",
-    "timestamp": "2026-12-02T03:55:23.970787"
+    "timestamp": "2026-12-03T08:37:43.680405"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/875b1add-2803-4cc3-964b-0e351ed6ca1c",
     "error": "no website URL",
-    "timestamp": "2026-12-02T03:56:27.151532"
+    "timestamp": "2026-12-03T08:38:07.192274"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/b7373c43-580b-4044-a405-054073ac687b",
     "error": "429 Client Error: Too Many Requests for url: https://repweaknecht.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-02T03:56:32.585017"
+    "timestamp": "2026-12-03T08:38:10.335466"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36",
     "error": "410 Client Error: Gone for url: https://senatorfarry.com/",
-    "timestamp": "2026-12-02T03:56:37.004987"
+    "timestamp": "2026-12-03T08:38:13.128019"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/fea0b7c4-d51a-463f-964a-75722678083b",
     "error": "no website URL",
-    "timestamp": "2026-12-02T03:57:43.116294"
+    "timestamp": "2026-12-03T08:38:38.822682"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e396f514-a357-404f-bdb9-1ba33d97d0a7",
     "error": "429 Client Error: Too Many Requests for url: https://www.repflick.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-02T03:57:45.312418"
+    "timestamp": "2026-12-03T08:38:40.554807"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1",
     "error": "410 Client Error: Gone for url: https://senatorcoleman.com/",
-    "timestamp": "2026-12-02T03:58:00.991183"
+    "timestamp": "2026-12-03T08:38:44.396441"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/0df3f8d5-b6df-4cd8-a2c7-1dee651e60a8",
     "error": "no website URL",
-    "timestamp": "2026-12-02T03:58:14.316161"
+    "timestamp": "2026-12-03T08:38:56.015838"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/0e873ea0-c8a2-4fbb-a408-de0c5bd36de9",
     "error": "429 Client Error: Too Many Requests for url: https://www.pahousegop.com/",
-    "timestamp": "2026-12-02T03:58:35.706346"
+    "timestamp": "2026-12-03T08:39:15.321135"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repjoehamm.com/",
+    "timestamp": "2026-12-03T08:39:15.998508"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b1beaa5c-93d2-479e-9408-47c7687cd212",
+    "error": "429 Client Error: Too Many Requests for url: https://www.rephogan.com/NewsGroup/Latest-News",
+    "timestamp": "2026-12-03T08:39:17.393049"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/00e98952-3983-44cd-aeca-09fb6cd84f3d",
     "error": "404 Client Error: Not Found for url: https://senatorpicozzi.com/InTheNews/",
-    "timestamp": "2026-12-02T03:59:20.648729"
+    "timestamp": "2026-12-03T08:39:23.285016"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/23a2b079-dc91-49b0-b08e-f3ae80fba11f",
     "error": "429 Client Error: Too Many Requests for url: https://www.repfritz.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-02T04:00:07.438916"
+    "timestamp": "2026-12-03T08:39:39.859719"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/36348b5e-47fe-404a-b6c3-99359115846c",
     "error": "429 Client Error: Too Many Requests for url: https://www.reprapp.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-02T04:01:06.137933"
+    "timestamp": "2026-12-03T08:40:01.405721"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/93435394-e853-45f2-9e88-65399b3f9042",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repwhite.com/NewsGroup/Press-Releases",
+    "timestamp": "2026-12-03T08:40:59.880434"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b4559406-2139-4c7c-9ce9-7a2a604a8a95",
+    "error": "HTTPSConnectionPool(host='www.repmiloumackenziepa.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1018)')))",
+    "timestamp": "2026-12-03T08:41:21.260211"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/f5b2ec4d-1d69-483a-a6ec-143d50ad395b",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-02T04:03:43.601842"
+    "timestamp": "2026-12-03T08:41:21.924621"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/69faf85a-c63c-4d75-9801-047fffddf228",
     "error": "no website URL",
-    "timestamp": "2026-12-02T04:04:59.392472"
+    "timestamp": "2026-12-03T08:42:08.143455"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5",
     "error": "410 Client Error: Gone for url: https://senatorbrown40.com/",
-    "timestamp": "2026-12-02T04:05:04.000219"
+    "timestamp": "2026-12-03T08:42:11.113992"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/7c0b9792-8ece-4ae8-b0f3-f5d4b79ff9f1",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-02T04:05:22.578269"
+    "timestamp": "2026-12-03T08:42:28.993910"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de68158e-3cc9-4651-b3a1-71f5e77b7dab",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-02T04:06:17.923612"
+    "timestamp": "2026-12-03T08:42:53.225068"
   },
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/bda0ab75-036f-49bd-9dd5-cfc9c55eec02",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repmehaffie.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-02T04:06:40.713809"
+    "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repwoods.com/",
+    "timestamp": "2026-12-03T08:43:05.893958"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db",
     "error": "410 Client Error: Gone for url: https://senatorpennycuick.com/",
-    "timestamp": "2026-12-02T04:06:48.079292"
+    "timestamp": "2026-12-03T08:43:14.525193"
   },
   {
     "step": "summarize_releases",
     "severity": "warning",
-    "error": "207 summaries failed (will retry next run)"
+    "error": "209 summaries failed (will retry next run)"
   }
 ]
