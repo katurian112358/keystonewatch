@@ -140,26 +140,6 @@
     }
   },
   {
-    "id": "ocd-person/19dca465-48d8-4b4a-84e2-79ef9797c986",
-    "name": "Ana Tiburcio",
-    "party": "Democratic",
-    "chamber": "lower",
-    "district": "22",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/2062.jpg",
-    "openstates_url": "https://openstates.org/person/ana-tiburcio-mndnZVjLHUSV2A1z83YOc/",
-    "web_links": [
-      "https://www.pahouse.com/Tiburcio/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "reptiburcio@pahouse.net",
-      "website": "https://www.pahouse.com/Tiburcio/",
-      "voice": "717-705-6433",
-      "address": "Room 109B, East Wing P.O. Box 202022, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/628312bf-7920-44b7-b226-90c92f92a123",
     "name": "Andre Carroll",
     "party": "Democratic",
@@ -216,26 +196,6 @@
       "website": "https://www.repkuzma.com/",
       "voice": "717-260-6122",
       "address": "Room 159B, East Wing P.O. Box 202039, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/999d1ffd-b893-4aac-9fbb-ae43b3039038",
-    "name": "Anita Kulik",
-    "party": "Democratic",
-    "chamber": "lower",
-    "district": "45",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1744.jpg",
-    "openstates_url": "https://openstates.org/person/anita-kulik-4frdCi21c3yi5ajYD3jNiC/",
-    "web_links": [
-      "https://www.pahouse.com/kotik"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "akulik@pahouse.net",
-      "website": "https://www.pahouse.com/kotik",
-      "voice": "717-783-3780",
-      "address": "Room 101, Irvis Office Building P.O. Box 202045, Harrisburg, PA 17120"
     }
   },
   {
@@ -339,6 +299,23 @@
     }
   },
   {
+    "id": "ocd-person/4e3f8814-ae6e-4d67-9a0f-8b2c9c5a7d74",
+    "name": "Ben Humble",
+    "party": "Republican",
+    "chamber": "lower",
+    "district": "50",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Ben_Humble_2026-06-03_215000.jpeg",
+    "openstates_url": "https://openstates.org/person/ben-humble-2NeR06bMsUHJGi1LstFxdU/",
+    "web_links": [
+      "https://www.rephumble.com/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.rephumble.com/"
+    }
+  },
+  {
     "id": "ocd-person/b64463e2-41f6-4d58-a725-03db71798c1c",
     "name": "Ben Sanchez",
     "party": "Democratic",
@@ -419,6 +396,23 @@
     }
   },
   {
+    "id": "ocd-person/f268d5f4-8364-452f-a179-b951115d197f",
+    "name": "Brad Chambers",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "41",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/972/221972.jpg?rand=5738",
+    "openstates_url": "https://openstates.org/person/brad-chambers-7NQ3IWxXdzlG5lIgeh7Pbj/",
+    "web_links": [
+      "https://www.pahouse.com/chambers/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/chambers/"
+    }
+  },
+  {
     "id": "ocd-person/979ea568-4c43-41bd-ba1e-4c2da172bb82",
     "name": "Brad Roae",
     "party": "Republican",
@@ -436,26 +430,6 @@
       "website": "https://www.reproae.com/",
       "voice": "717-787-2353",
       "address": "Room 151, East Wing P.O. Box 202006, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/f619eb4d-d296-46b9-af60-12f33d90e6e0",
-    "name": "Brandon Dukes",
-    "party": "Democratic",
-    "chamber": "lower",
-    "district": "12",
-    "title": "Representative",
-    "image_url": "https://www.pahouse.com/imageHandler/top/125/175/755deff6-049c-f111-afcc-b489d332d98e",
-    "openstates_url": "https://openstates.org/person/brandon-dukes-7UNxMjJD4Erfx3V9GyiLlA/",
-    "web_links": [
-      "https://www.pahouse.com/dukes/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "repdukes@pahouse.net",
-      "website": "https://www.pahouse.com/dukes/",
-      "voice": "717-783-4303",
-      "address": "Room 25-A, East Wing P.O. Box 202012, Harrisburg, PA 17120"
     }
   },
   {
@@ -494,26 +468,6 @@
       "website": "https://www.palegis.us/house/members/bio/2033/rep-pugh",
       "voice": "717-787-3798",
       "address": "Room 423, Irvis Office Building P.O. Box 202120, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/1a6e36d3-ff44-4e21-bb9d-397a56482b34",
-    "name": "Brett Miller",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "41",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1699.jpg",
-    "openstates_url": "https://openstates.org/person/brett-miller-nsARmq0oUeUCYoGbBtOhI/",
-    "web_links": [
-      "https://www.repmiller.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "bmiller@pahousegop.com",
-      "website": "https://www.repmiller.com/",
-      "voice": "717-705-7161",
-      "address": "Room 54A, East Wing P.O. Box 202041, Harrisburg, PA 17120"
     }
   },
   {
@@ -577,6 +531,21 @@
     }
   },
   {
+    "id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
+    "name": "Brian Wrightson",
+    "party": "Democratic",
+    "chamber": "upper",
+    "district": "40",
+    "title": "Senator",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brian_Wrightson_20260519_004515_1.jpg",
+    "openstates_url": "https://openstates.org/person/brian-wrightson-6lUsol84DJMPlIjVX6wqll/",
+    "web_links": [],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.palegis.us/senate/members/bio/2093/sen-wrightson"
+    }
+  },
+  {
     "id": "ocd-person/e5149ed2-f2bb-4054-8064-e2331ffaf1c0",
     "name": "Bridget Malloy Kosierowski",
     "party": "Democratic",
@@ -597,43 +566,37 @@
     }
   },
   {
-    "id": "ocd-person/fd5d0580-766c-482c-a12f-e4689e0bcf30",
-    "name": "Bryan Cutler",
-    "party": "Republican",
+    "id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
+    "name": "Brittany Bloam",
+    "party": "Democratic",
     "chamber": "lower",
-    "district": "100",
+    "district": "45",
     "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1105.jpg",
-    "openstates_url": "https://openstates.org/person/bryan-cutler-7i5ZJnqC3tv8zNRol5CxDE/",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brittany_Bloam_20260324_055455.jpg",
+    "openstates_url": "https://openstates.org/person/brittany-bloam-1gLF8dt7rYgbgeIXW5QiSQ/",
     "web_links": [
-      "https://www.repcutler.com/"
+      "https://www.pahouse.com/Bloam/"
     ],
     "social_links": {},
     "contact_details": {
-      "email": "bcutler@pahousegop.com",
-      "website": "https://www.repcutler.com/",
-      "voice": "717-783-6424",
-      "address": "Room 45, East Wing P.O. Box 202100, Harrisburg, PA 17120"
+      "website": "https://www.pahouse.com/Bloam/"
     }
   },
   {
-    "id": "ocd-person/9b9857aa-5fad-4678-a4f9-7e40bc642f64",
-    "name": "Bud Cook",
-    "party": "Republican",
+    "id": "ocd-person/3b8a6b7f-2d33-45d0-87f8-7acf019874e3",
+    "name": "Bryan Allen",
+    "party": "Democratic",
     "chamber": "lower",
-    "district": "50",
+    "district": "18",
     "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1745.jpg",
-    "openstates_url": "https://openstates.org/person/bud-cook-4jbQkCXkTl1xNFk7YWPZ8m/",
+    "image_url": "https://img.legistorm.com/people/348/79348.jpg?rand=58299",
+    "openstates_url": "https://openstates.org/person/bryan-allen-1oLnvpdpbK3QvSbtLnmdjn/",
     "web_links": [
-      "https://www.repbudcook.com/"
+      "https://www.pahouse.com/Allen/"
     ],
     "social_links": {},
     "contact_details": {
-      "email": "bcook@pahousegop.com",
-      "website": "https://www.repbudcook.com/",
-      "voice": "717-783-8655",
-      "address": "Room B13, Main Capitol Building P.O. Box 202050, Harrisburg, PA 17120"
+      "website": "https://www.pahouse.com/Allen/"
     }
   },
   {
@@ -756,6 +719,23 @@
     }
   },
   {
+    "id": "ocd-person/085a683a-2eab-4793-b6e5-59e91c07c6a3",
+    "name": "Ce-Ce Gerlach",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "22",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/004/194004.jpg?rand=5691",
+    "openstates_url": "https://openstates.org/person/ce-ce-gerlach-FlFnQO0SlAqqEbAZcDaEN/",
+    "web_links": [
+      "https://www.pahouse.com/Gerlach/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Gerlach/"
+    }
+  },
+  {
     "id": "ocd-person/851902e6-5649-4c0c-948a-57fb9c1dd40d",
     "name": "Chad Reichard",
     "party": "Republican",
@@ -816,6 +796,23 @@
     }
   },
   {
+    "id": "ocd-person/94a4425a-6e88-46f8-a736-b25260cb5a92",
+    "name": "Chris Johnson",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "200",
+    "title": "Representative",
+    "image_url": "https://www.kipp.org/wp-content/uploads/2017/10/Christopher-Johnson-KIPP-Philly.jpg",
+    "openstates_url": "https://openstates.org/person/chris-johnson-4WTviyPqAOHrsNOpZMGXic/",
+    "web_links": [
+      "https://www.pahouse.com/Johnson/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Johnson/"
+    }
+  },
+  {
     "id": "ocd-person/d83a0679-02c9-469b-89ed-11f9b46166c5",
     "name": "Chris Pielli",
     "party": "Democratic",
@@ -836,23 +833,18 @@
     }
   },
   {
-    "id": "ocd-person/e6a8e555-0d65-4a1f-9673-56ad1e3c7855",
-    "name": "Chris Rabb",
+    "id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
+    "name": "Chris Thomas",
     "party": "Democratic",
-    "chamber": "lower",
-    "district": "200",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1760.jpg",
-    "openstates_url": "https://openstates.org/person/chris-rabb-71FQ5cMXymVLQBvyTJ2GCj/",
-    "web_links": [
-      "https://www.pahouse.com/Rabb/"
-    ],
+    "chamber": "upper",
+    "district": "24",
+    "title": "Senator",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Untitled-design-_8__20260827_164727_52911_1.png",
+    "openstates_url": "https://openstates.org/person/chris-thomas-45y9wGx6JeHit01O6CzbMq/",
+    "web_links": [],
     "social_links": {},
     "contact_details": {
-      "email": "reprabb@pahouse.net",
-      "website": "https://www.pahouse.com/Rabb/",
-      "voice": "717-783-2178",
-      "address": "Room 322, Irvis Office Building P.O. Box 202200, Harrisburg, PA 17120"
+      "website": "https://www.palegis.us/senate/members/bio/2094/sen-thomas"
     }
   },
   {
@@ -913,26 +905,6 @@
       "website": "https://www.repstaats.com/",
       "voice": "717-783-3154",
       "address": "Room 110, Ryan Office Building P.O. Box 202145, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/e17c51da-556e-4afe-aad4-137ee3a0881e",
-    "name": "Craig Williams",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "160",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1916.jpg",
-    "openstates_url": "https://openstates.org/person/craig-williams-6rU5RhL8XjIeTjymUnwjWg/",
-    "web_links": [
-      "https://www.repcraigwilliams.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "craig.williams@pahousegop.com",
-      "website": "https://www.repcraigwilliams.com/",
-      "voice": "717-783-3038",
-      "address": "Room 3, East Wing P.O. Box 202160, Harrisburg, PA 17120"
     }
   },
   {
@@ -1236,6 +1208,23 @@
     }
   },
   {
+    "id": "ocd-person/01d50576-8ff0-4a80-9fdd-ab5adf46a6af",
+    "name": "Dave Nissley",
+    "party": "Republican",
+    "chamber": "lower",
+    "district": "100",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Dave_Nissley_2026.jpg",
+    "openstates_url": "https://openstates.org/person/dave-nissley-3SLHqIyAw6MqS0i3HCUKF/",
+    "web_links": [
+      "https://www.repnissley.com/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.repnissley.com/"
+    }
+  },
+  {
     "id": "ocd-person/2fbada46-9c48-4be5-a49f-e1ca0af132ed",
     "name": "Dave Zimmerman",
     "party": "Republican",
@@ -1253,26 +1242,6 @@
       "website": "https://www.repzimmerman.com/",
       "voice": "717-787-3531",
       "address": "Room 420, Irvis Office Building P.O. Box 202099, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/fb4a0115-dd63-4e25-8d36-0ea6afc55faf",
-    "name": "David Maloney",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "130",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1226.jpg",
-    "openstates_url": "https://openstates.org/person/david-maloney-7eAtQwRmpIswfsAvCjwZUV/",
-    "web_links": [
-      "https://www.repmaloney.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "dmaloney@pahousegop.com",
-      "website": "https://www.repmaloney.com/",
-      "voice": "717-260-6161",
-      "address": "Room 7, East Wing P.O. Box 202130, Harrisburg, PA 17120"
     }
   },
   {
@@ -1336,26 +1305,6 @@
     }
   },
   {
-    "id": "ocd-person/5913495d-53f8-4c39-8507-650cfe51c08b",
-    "name": "Donna Scheuren",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "147",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1973.jpg",
-    "openstates_url": "https://openstates.org/person/donna-scheuren-2i587vHtw28QeTBUrYNUDb/",
-    "web_links": [
-      "https://www.repscheuren.com"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "dscheuren@pahousegop.gov",
-      "website": "https://www.repscheuren.com",
-      "voice": "717-787-9501",
-      "address": "Room 159A, East Wing P.O. Box 202147, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/cda65f80-13e8-463c-88fa-6f5569a599bf",
     "name": "Doug Mastriano",
     "party": "Republican",
@@ -1416,23 +1365,18 @@
     }
   },
   {
-    "id": "ocd-person/c1cb6f95-37c8-4e25-802e-80387e70ad74",
-    "name": "Eddie Pashinski",
+    "id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
+    "name": "Eileen Hartnett Albillar",
     "party": "Democratic",
-    "chamber": "lower",
-    "district": "121",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1112.jpg",
-    "openstates_url": "https://openstates.org/person/eddie-pashinski-5tgULs86gk6ijWzBwJnWU8/",
-    "web_links": [
-      "https://pahouse.com/Pashinski"
-    ],
+    "chamber": "upper",
+    "district": "6",
+    "title": "Senator",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Eileen_Hartnett_Albillar_20260519_003454_1.jpg",
+    "openstates_url": "https://openstates.org/person/eileen-hartnett-albillar-44qh4TO6iN4GGjP37Oeljc/",
+    "web_links": [],
     "social_links": {},
     "contact_details": {
-      "email": "reppashinski@pahouse.net",
-      "website": "https://pahouse.com/Pashinski",
-      "voice": "717-783-0686",
-      "address": "Room 212, Irvis Office Building P.O. Box 202121, Harrisburg, PA 17120"
+      "website": "https://www.palegis.us/senate/members/bio/2092/sen-albillar"
     }
   },
   {
@@ -1473,6 +1417,23 @@
       "website": "https://www.pahouse.com/fiedler",
       "voice": "717-787-5774",
       "address": "Room 317, Irvis Office Building P.O. Box 202184, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/977cb39a-d068-4a70-8185-87050fffb597",
+    "name": "Elizabeth Moro",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "160",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/090/220090.jpg?rand=55743",
+    "openstates_url": "https://openstates.org/person/elizabeth-moro-4bqpT7bkh8LShtIAMpXymV/",
+    "web_links": [
+      "https://www.pahouse.com/Moro/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Moro/"
     }
   },
   {
@@ -1571,46 +1532,6 @@
       "website": "https://www.pahouse.com/Burns",
       "voice": "717-772-8056",
       "address": "Room 332, Main Capitol Building P.O. Box 202072, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36",
-    "name": "Frank Farry",
-    "party": "Republican",
-    "chamber": "upper",
-    "district": "6",
-    "title": "Senator",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1169.jpg",
-    "openstates_url": "https://openstates.org/person/frank-farry-2xFcE7ATRv5iLVvykCuBok/",
-    "web_links": [
-      "https://senatorfarry.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "ffarry@pasen.gov",
-      "website": "https://senatorfarry.com/",
-      "voice": "717-787-5072",
-      "address": "Room 351, Main Capitol Senate Box 203006, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/3088ff8e-d2d9-46b9-8ea3-bd35af9438c2",
-    "name": "Gary Day",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "187",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1190.jpg",
-    "openstates_url": "https://openstates.org/person/gary-day-1TaEss3YmhHVqqylgZjqmA/",
-    "web_links": [
-      "https://www.staterepgaryday.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "gday@pahousegop.com",
-      "website": "https://www.staterepgaryday.com/",
-      "voice": "717-787-1000",
-      "address": "Room 432, Irvis Office Building P.O. Box 202187, Harrisburg, PA 17120"
     }
   },
   {
@@ -1714,23 +1635,20 @@
     }
   },
   {
-    "id": "ocd-person/7a1f510f-12e0-4018-b6da-556b404399be",
-    "name": "Greg Vitali",
+    "id": "ocd-person/4a48a6a7-2bec-4403-8c76-604b539021e5",
+    "name": "Hadley Haas",
     "party": "Democratic",
     "chamber": "lower",
-    "district": "166",
+    "district": "44",
     "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/210.jpg",
-    "openstates_url": "https://openstates.org/person/greg-vitali-3iRNHwN5yBcxnIICcfRHQs/",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/HadleyHaas2024.jpg",
+    "openstates_url": "https://openstates.org/person/hadley-haas-2GAdIIFr3yJlgBrQAqNiWj/",
     "web_links": [
-      "https://www.pahouse.com/vitali"
+      "https://www.pahouse.com/haas/"
     ],
     "social_links": {},
     "contact_details": {
-      "email": "repvitali@pahouse.net",
-      "website": "https://www.pahouse.com/vitali",
-      "voice": "717-787-7647",
-      "address": "Room 30, East Wing P.O. Box 202166, Harrisburg, PA 17120"
+      "website": "https://www.pahouse.com/haas/"
     }
   },
   {
@@ -1834,24 +1752,6 @@
     }
   },
   {
-    "id": "ocd-person/fea0b7c4-d51a-463f-964a-75722678083b",
-    "name": "James Malone",
-    "party": "Democratic",
-    "chamber": "upper",
-    "district": "36",
-    "title": "Senator",
-    "image_url": "https://www.palegis.us/resources/images/members/300/2061.jpg",
-    "openstates_url": "https://openstates.org/person/james-malone-7kTUxMzozb2oawCaUpo1YR/",
-    "web_links": [],
-    "social_links": {},
-    "contact_details": {
-      "email": "malone@pasenate.com",
-      "website": "https://www.palegis.us/senate/members/bio/2061/sen-malone",
-      "voice": "717-787-4420",
-      "address": "Room 184, Main Capitol Senate Box 203036, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/82938e14-97ce-44f0-942f-5bd2d7c532ba",
     "name": "Jamie Barton",
     "party": "Republican",
@@ -1929,26 +1829,6 @@
       "website": "https://www.pahouse.com/Solomon/",
       "voice": "717-787-4117",
       "address": "Room 323, Main Capitol Building P.O. Box 202202, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1",
-    "name": "Jarrett Coleman",
-    "party": "Republican",
-    "chamber": "upper",
-    "district": "16",
-    "title": "Senator",
-    "image_url": "https://www.palegis.us/resources/images/members/300/2008.jpg",
-    "openstates_url": "https://openstates.org/person/jarrett-coleman-7CtZuXC0YGWEXIeQoPlwIL/",
-    "web_links": [
-      "https://senatorcoleman.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "jcoleman@pasen.gov",
-      "website": "https://senatorcoleman.com/",
-      "voice": "717-787-1349",
-      "address": "Room 459, Main Capitol Senate Box 203016, Harrisburg, PA 17120"
     }
   },
   {
@@ -2052,6 +1932,23 @@
     }
   },
   {
+    "id": "ocd-person/0a07af41-7b3a-4a1b-ad9a-9a2fd42d8e1b",
+    "name": "Jeff Warren",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "137",
+    "title": "Representative",
+    "image_url": "https://www.conservationpa.org/sites/default/files/person/warren.png",
+    "openstates_url": "https://openstates.org/person/jeff-warren-IvQyfip3JGDg1F0G0ViOJ/",
+    "web_links": [
+      "https://www.pahouse.com/JWarren/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/JWarren/"
+    }
+  },
+  {
     "id": "ocd-person/65b852b7-0c73-487d-aaf4-2b6648fa6383",
     "name": "Jen Mazzocco",
     "party": "Democratic",
@@ -2147,6 +2044,23 @@
       "website": "https://www.pahouse.com/benham/",
       "voice": "717-783-0411",
       "address": "Room 219, Irvis Office Building P.O. Box 202036, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/d9bb5305-10fa-427a-92ba-2ceeb2f1d7dc",
+    "name": "Jessica McClay",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "121",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/200/222200.jpg?rand=52437",
+    "openstates_url": "https://openstates.org/person/jessica-mcclay-6cqwQZzQwh1qQe0okqPzmG/",
+    "web_links": [
+      "https://www.pahouse.com/McClay/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/McClay/"
     }
   },
   {
@@ -2330,26 +2244,6 @@
     }
   },
   {
-    "id": "ocd-person/0e873ea0-c8a2-4fbb-a408-de0c5bd36de9",
-    "name": "Joe Emrick",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "137",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1207.jpg",
-    "openstates_url": "https://openstates.org/person/joe-emrick-RPhN4h3lE6kVM8QHb11sf/",
-    "web_links": [
-      "https://www.repemrick.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "jemrick@pahousegop.com",
-      "website": "https://www.repemrick.com/",
-      "voice": "717-260-6159",
-      "address": "Room 401, Irvis Office Building P.O. Box 202137, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
     "name": "Joe Hamm",
     "party": "Republican",
@@ -2367,26 +2261,6 @@
       "website": "https://www.repjoehamm.com/",
       "voice": "717-787-5270",
       "address": "Room 431, Irvis Office Building P.O. Box 202084, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/b1beaa5c-93d2-479e-9408-47c7687cd212",
-    "name": "Joe Hogan",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "142",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1971.jpg",
-    "openstates_url": "https://openstates.org/person/joe-hogan-5POm7sH7n5GCGlMWYLGv6g/",
-    "web_links": [
-      "https://www.rephogan.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "jhogan@pahousegop.com",
-      "website": "https://www.rephogan.com/",
-      "voice": "717-260-6140",
-      "address": "Room 161B, East Wing P.O. Box 202142, Harrisburg, PA 17120"
     }
   },
   {
@@ -2569,26 +2443,6 @@
     }
   },
   {
-    "id": "ocd-person/8c1966e4-80f4-4a98-bf55-b1de0b9705b3",
-    "name": "John Lawrence",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "13",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1215.jpg",
-    "openstates_url": "https://openstates.org/person/john-lawrence-4GMX8ZurIFKMEGDoSwYye3/",
-    "web_links": [
-      "https://www.replawrence.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "jlawrenc@pahousegop.com",
-      "website": "https://www.replawrence.com/",
-      "voice": "717-260-6117",
-      "address": "Room 105, Ryan Office Building P.O. Box 202013, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/b6a10f6b-3f2e-42df-adf9-7184222af2c2",
     "name": "John Schlegel",
     "party": "Republican",
@@ -2729,6 +2583,24 @@
     }
   },
   {
+    "id": "ocd-person/0320f786-ac49-4c38-9b4d-5f2566d9c05f",
+    "name": "Judy Trombetta",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "166",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Judy-Trombetta-Headshot_20260513_181205_29487.jpg",
+    "openstates_url": "https://openstates.org/person/judy-trombetta-5u2etGLoEN6xqOvcOPZEt/",
+    "web_links": [
+      "https://www.pahouse.com/Trombetta/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "email": "reptrombetta@pahouse.net",
+      "website": "https://www.pahouse.com/Trombetta/"
+    }
+  },
+  {
     "id": "ocd-person/b6ed7151-9ea4-4828-b639-785f9e358eb1",
     "name": "Judy Ward",
     "party": "Republican",
@@ -2766,26 +2638,6 @@
       "website": "https://www.pahouse.com/fleming/",
       "voice": "717-772-0674",
       "address": "Room 27A, East Wing P.O. Box 202105, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/26925ace-f614-409d-80a2-9b6a42e7ddb5",
-    "name": "K.C. Tomlinson",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "18",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1876.jpg",
-    "openstates_url": "https://openstates.org/person/k-c-tomlinson-1AmakPhHnlDalcmSHGLCcP/",
-    "web_links": [
-      "https://www.reptomlinson.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "ktomlinson@pahousegop.com",
-      "website": "https://www.reptomlinson.com/",
-      "voice": "717-783-7319",
-      "address": "Room 161A, East Wing P.O. Box 202018, Harrisburg, PA 17120"
     }
   },
   {
@@ -2869,26 +2721,6 @@
     }
   },
   {
-    "id": "ocd-person/99c32bc9-33c2-4394-94e6-2f9d0ff43133",
-    "name": "Keith Harris",
-    "party": "Democratic",
-    "chamber": "lower",
-    "district": "195",
-    "title": "Representative",
-    "image_url": "https://storage.googleapis.com/enview-public-general/legislative-people-photos/150757.jpg",
-    "openstates_url": "https://openstates.org/person/keith-harris-4g91CjoOFYYxPMicEdwyn5/",
-    "web_links": [
-      "https://www.pahouse.com/KHarris/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "kharris@pahouse.net",
-      "website": "https://www.pahouse.com/KHarris/",
-      "voice": "717-787-3480",
-      "address": "Room 6A, East Wing P.O. Box 202195, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/5a5a7a42-bc5e-4a07-aee1-d1a01e810385",
     "name": "Kerry Benninghoff",
     "party": "Republican",
@@ -2926,6 +2758,23 @@
       "website": "https://senatorward.com/",
       "voice": "717-787-6063",
       "address": "Room 292, Main Capitol Senate Box 203039, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/df6fc854-79f6-4507-ad86-a6f9d655f90d",
+    "name": "Kristin Egan",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "142",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/KE2_20260427_172051_16482.jpg",
+    "openstates_url": "https://openstates.org/person/kristin-egan-6ncNAQfya9JHyeJulF5e8L/",
+    "web_links": [
+      "https://www.pahouse.com/Egan/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Egan/"
     }
   },
   {
@@ -3249,6 +3098,23 @@
     }
   },
   {
+    "id": "ocd-person/0120322d-c73e-43a8-beda-9bc0439ecb08",
+    "name": "Madelyn Alvarino",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "13",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/326/220326.jpg?rand=47561",
+    "openstates_url": "https://openstates.org/person/madelyn-alvarino-27hleUgrUwGao4k5J9xge/",
+    "web_links": [
+      "https://www.pahouse.com/Alvarino/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Alvarino/"
+    }
+  },
+  {
     "id": "ocd-person/96711736-a47d-4bd6-bcc3-92297ec01516",
     "name": "Malcolm Kenyatta",
     "party": "Democratic",
@@ -3349,6 +3215,23 @@
     }
   },
   {
+    "id": "ocd-person/26d1c817-642d-4491-804d-eb3dde34104c",
+    "name": "Margaret Burke",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "147",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/715/221715.jpg?rand=47226",
+    "openstates_url": "https://openstates.org/person/margaret-burke-1BFZtFAmSzcRRqur0lH6tw/",
+    "web_links": [
+      "https://www.pahouse.com/Burke/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Burke/"
+    }
+  },
+  {
     "id": "ocd-person/323c52e8-f841-4a0b-a49e-91103949fbc8",
     "name": "Maria Collett",
     "party": "Democratic",
@@ -3386,6 +3269,21 @@
       "website": "https://www.repgillen.com/",
       "voice": "717-787-8550",
       "address": "Room 18, East Wing P.O. Box 202128, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
+    "name": "Mark Pinsley",
+    "party": "Democratic",
+    "chamber": "upper",
+    "district": "16",
+    "title": "Senator",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/MarkPinsley_2026-10-01_181808.jpg",
+    "openstates_url": "https://openstates.org/person/mark-pinsley-5AOgmKRWU1au8c8Gf1kiTw/",
+    "web_links": [],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.palegis.us/senate/members/bio/2095/sen-pinsley"
     }
   },
   {
@@ -3489,26 +3387,6 @@
     }
   },
   {
-    "id": "ocd-person/2b9c199b-dd4e-477a-a5d0-849180c956a0",
-    "name": "Mary Jo Daley",
-    "party": "Democratic",
-    "chamber": "lower",
-    "district": "148",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1622.jpg",
-    "openstates_url": "https://openstates.org/person/mary-jo-daley-1KI0UeoBf6jy5QM15mWVAO/",
-    "web_links": [
-      "https://www.pahouse.com/MDaley/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "repmaryjodaley@pahouse.net",
-      "website": "https://www.pahouse.com/MDaley/",
-      "voice": "717-787-9475",
-      "address": "Room 225, Irvis Office Building P.O. Box 202148, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/a15da78b-2475-4606-854f-7477dfc4233d",
     "name": "Matt Bradford",
     "party": "Democratic",
@@ -3549,6 +3427,38 @@
     }
   },
   {
+    "id": "ocd-person/c7850785-1f1b-489e-b38a-95e5a026030a",
+    "name": "Megan Griffin-Shelley",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "148",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/971/167971.jpg?rand=50227",
+    "openstates_url": "https://openstates.org/person/megan-griffin-shelley-64UGatyo2dTdPsbg3NK5V4/",
+    "web_links": [
+      "https://www.pahouse.com/Griffin-Shelley/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Griffin-Shelley/"
+    }
+  },
+  {
+    "id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
+    "name": "Melissa Brewer",
+    "party": "Republican",
+    "chamber": "lower",
+    "district": "130",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Melissa_Brewer_26.jpeg",
+    "openstates_url": "https://openstates.org/person/melissa-brewer-3p6doOcAcCb61r4DAGRqX0/",
+    "web_links": [],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.palegis.us/house/members/bio/2069/rep-brewer"
+    }
+  },
+  {
     "id": "ocd-person/2cb7688e-e8ea-431e-9f56-34ee9a9a3ecc",
     "name": "Melissa Shusterman",
     "party": "Democratic",
@@ -3566,6 +3476,23 @@
       "website": "https://www.pahouse.com/shusterman",
       "voice": "717-787-7524",
       "address": "Room 114, Irvis Office Building P.O. Box 202157, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/63af6c8c-2104-4a0b-b27d-f659cf69d968",
+    "name": "Meriam Sabih",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "131",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Meriam_Sabih_2026.jpg",
+    "openstates_url": "https://openstates.org/person/meriam-sabih-326PNcHPaBWp7JmJ2DJRsm/",
+    "web_links": [
+      "https://www.pahouse.com/Sabih/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Sabih/"
     }
   },
   {
@@ -3666,26 +3593,6 @@
       "website": "https://www.pahouse.com/Schlossberg/",
       "voice": "717-705-1869",
       "address": "Room 121, Main Capitol Building P.O. Box 202132, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/b4559406-2139-4c7c-9ce9-7a2a604a8a95",
-    "name": "Milou Mackenzie",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "131",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1909.jpg",
-    "openstates_url": "https://openstates.org/person/milou-mackenzie-5UHj9FUh9JeA5FstvcuvtV/",
-    "web_links": [
-      "https://www.repmiloumackenziepa.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "mmackenzie@pahousegop.com",
-      "website": "https://www.repmiloumackenziepa.com/",
-      "voice": "717-783-1673",
-      "address": "Room 405, Irvis Office Building P.O. Box 202131, Harrisburg, PA 17120"
     }
   },
   {
@@ -3866,6 +3773,23 @@
       "website": "https://pasenatornick.com/",
       "voice": "717-787-5580",
       "address": "Room 460, Main Capitol Senate Box 203045, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/af38be09-4e61-4853-8502-e359404e6f31",
+    "name": "Nicky Woods",
+    "party": "Republican",
+    "chamber": "lower",
+    "district": "98",
+    "title": "Representative",
+    "image_url": "https://static.wixstatic.com/media/60732a_0f20cfaad5f349b18f8325fee1f43d23~mv2.jpg/v1/fill/w_498,h_666,al_c,q_80,enc_avif,quality_auto/60732a_0f20cfaad5f349b18f8325fee1f43d23~mv2.jpg",
+    "openstates_url": "https://openstates.org/person/nicky-woods-5KdaULUjfczyLTOHMRBYv3/",
+    "web_links": [
+      "https://www.repwoods.com/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.repwoods.com/"
     }
   },
   {
@@ -4109,6 +4033,23 @@
     }
   },
   {
+    "id": "ocd-person/f5e62c86-58b8-40f2-a89d-5ba1cc4cea4b",
+    "name": "Rachel Cuevas",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "187",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Apr212026_13211_IMG-20260407-155438_2026-04-23_170454.png",
+    "openstates_url": "https://openstates.org/person/rachel-cuevas-7U0JDDKWss2ZaM8DL98Y3P/",
+    "web_links": [
+      "https://www.pahouse.com/Cuevas/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Cuevas/"
+    }
+  },
+  {
     "id": "ocd-person/a737f4d4-5b45-469b-8d51-98c7aa78183a",
     "name": "Regina Young",
     "party": "Democratic",
@@ -4267,26 +4208,6 @@
     }
   },
   {
-    "id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5",
-    "name": "Rosemary Brown",
-    "party": "Republican",
-    "chamber": "upper",
-    "district": "40",
-    "title": "Senator",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1200.jpg",
-    "openstates_url": "https://openstates.org/person/rosemary-brown-1tHv3Bu2gm61TAsj0A06dx/",
-    "web_links": [
-      "https://senatorbrown40.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "rbrown@pasen.gov",
-      "website": "https://senatorbrown40.com/",
-      "voice": "717-787-6123",
-      "address": "Room 172, Main Capitol Senate Box 203040, Harrisburg, PA 17120"
-    }
-  },
-  {
     "id": "ocd-person/5348e28d-bbbe-493f-8f77-a509cb315abe",
     "name": "Russ Diamond",
     "party": "Republican",
@@ -4344,6 +4265,24 @@
       "website": "https://www.repwarner.com/",
       "voice": "717-787-1540",
       "address": "Room B12, Main Capitol Building P.O. Box 202052, Harrisburg, PA 17120"
+    }
+  },
+  {
+    "id": "ocd-person/d17c0884-ebd9-4d22-917d-ca634f0c594a",
+    "name": "Sara Agerton",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "88",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/863/219863.jpg?rand=7654",
+    "openstates_url": "https://openstates.org/person/sara-agerton-6NI4wOMFsVwC7k9GkhumOA/",
+    "web_links": [
+      "https://www.pahouse.com/Agerton/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "email": "repagerton@pahouse.net",
+      "website": "https://www.pahouse.com/Agerton/"
     }
   },
   {
@@ -4427,6 +4366,23 @@
     }
   },
   {
+    "id": "ocd-person/327f6705-9250-4f8c-aa01-0c7bea0c3970",
+    "name": "Scott Timko",
+    "party": "Republican",
+    "chamber": "lower",
+    "district": "12",
+    "title": "Representative",
+    "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/IMG-5725_20260811_155413_32560_1.jpeg",
+    "openstates_url": "https://openstates.org/person/scott-timko-1XHq2jleTtc8Hxeyy6YLom/",
+    "web_links": [
+      "https://www.reptimko.com/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.reptimko.com/"
+    }
+  },
+  {
     "id": "ocd-person/d8624d56-a38e-4918-98ac-d7795569ad06",
     "name": "Sean Dougherty",
     "party": "Democratic",
@@ -4467,43 +4423,20 @@
     }
   },
   {
-    "id": "ocd-person/7c0b9792-8ece-4ae8-b0f3-f5d4b79ff9f1",
-    "name": "Shelby Labs",
-    "party": "Republican",
+    "id": "ocd-person/6447639c-c00e-48f2-a76f-48768bb211d7",
+    "name": "Sierra McNeil",
+    "party": "Democratic",
     "chamber": "lower",
-    "district": "143",
+    "district": "195",
     "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1911.jpg",
-    "openstates_url": "https://openstates.org/person/shelby-labs-3m4LSZGZDUfx5SRyWjsPGD/",
+    "image_url": "https://www.lasalle.edu/wp-content/uploads/2025/07/Untitled-design-300x300.png",
+    "openstates_url": "https://openstates.org/person/sierra-mcneil-33DrAfHU0L5IuI15aFpKSd/",
     "web_links": [
-      "https://www.repshelbylabs.net/"
+      "https://www.pahouse.com/McNeil/"
     ],
     "social_links": {},
     "contact_details": {
-      "email": "slabs@pahousegop.com",
-      "website": "https://www.repshelbylabs.net/",
-      "voice": "717-787-8556",
-      "address": "Room 153B, East Wing P.O. Box 202143, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/9e4954ab-971c-4620-9f9d-ebb68311e3f1",
-    "name": "Sheryl Delozier",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "88",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1167.jpg",
-    "openstates_url": "https://openstates.org/person/sheryl-delozier-4ogIaqHyToi3bXYSnuIYN7/",
-    "web_links": [
-      "https://www.repdelozier.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "sdelozie@pahousegop.com",
-      "website": "https://www.repdelozier.com/",
-      "voice": "717-783-5282",
-      "address": "Room 315J, Main Capitol Building P.O. Box 202088, Harrisburg, PA 17120"
+      "website": "https://www.pahouse.com/McNeil/"
     }
   },
   {
@@ -4727,6 +4660,23 @@
     }
   },
   {
+    "id": "ocd-person/d6bd55e5-e960-401e-bbe7-6abb0043a745",
+    "name": "Tim Hayes",
+    "party": "Democratic",
+    "chamber": "lower",
+    "district": "143",
+    "title": "Representative",
+    "image_url": "https://img.legistorm.com/people/192/222192.jpg?rand=48571",
+    "openstates_url": "https://openstates.org/person/tim-hayes-6XCsqF3c5jOsgatERHIsLt/",
+    "web_links": [
+      "https://www.pahouse.com/Hayes/"
+    ],
+    "social_links": {},
+    "contact_details": {
+      "website": "https://www.pahouse.com/Hayes/"
+    }
+  },
+  {
     "id": "ocd-person/f9f2479f-0c37-47d1-a4eb-666146e2856f",
     "name": "Tim Kearney",
     "party": "Democratic",
@@ -4850,9 +4800,9 @@
     "id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
     "name": "Tom Jones",
     "party": "Republican",
-    "chamber": "lower",
-    "district": "98",
-    "title": "Representative",
+    "chamber": "upper",
+    "district": "36",
+    "title": "Senator",
     "image_url": "https://www.palegis.us/resources/images/members/300/1957.jpg",
     "openstates_url": "https://openstates.org/person/tom-jones-3sR1yWGBgcjevQw3l45ADj/",
     "web_links": [
@@ -4860,10 +4810,7 @@
     ],
     "social_links": {},
     "contact_details": {
-      "email": "tjones@pahousegop.com",
-      "website": "https://www.reptomjones.com/",
-      "voice": "717-783-2076",
-      "address": "Room 411, Irvis Office Building P.O. Box 202098, Harrisburg, PA 17120"
+      "website": "https://www.reptomjones.com/"
     }
   },
   {
@@ -4904,46 +4851,6 @@
       "website": "https://www.senatoranthonyhwilliams.com/",
       "voice": "717-787-5970",
       "address": "Room 11, East Wing Senate Box 203008, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db",
-    "name": "Tracy Pennycuick",
-    "party": "Republican",
-    "chamber": "upper",
-    "district": "24",
-    "title": "Senator",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1912.jpg",
-    "openstates_url": "https://openstates.org/person/tracy-pennycuick-6ckWUa1D24kQRYOS9TiLsZ/",
-    "web_links": [
-      "https://senatorpennycuick.com/"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "tpennycuick@pasen.gov",
-      "website": "https://senatorpennycuick.com/",
-      "voice": "717-787-3110",
-      "address": "Room 16, East Wing Senate Box 203024, Harrisburg, PA 17120"
-    }
-  },
-  {
-    "id": "ocd-person/590df273-5587-46bd-98dc-f3943cd1ddd8",
-    "name": "Valerie Gaydos",
-    "party": "Republican",
-    "chamber": "lower",
-    "district": "44",
-    "title": "Representative",
-    "image_url": "https://www.palegis.us/resources/images/members/300/1831.jpg",
-    "openstates_url": "https://openstates.org/person/valerie-gaydos-2i2gpwMtOz22kBKaZphJXM/",
-    "web_links": [
-      "http://RepGaydos.com"
-    ],
-    "social_links": {},
-    "contact_details": {
-      "email": "vgaydos@pahousegop.com",
-      "website": "http://RepGaydos.com",
-      "voice": "717-787-6651",
-      "address": "Room 107, Ryan Office Building P.O. Box 202044, Harrisburg, PA 17120"
     }
   },
   {
