@@ -1,12 +1,12 @@
 {
   "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-  "total_votes": 1313,
-  "yes_count": 1014,
-  "no_count": 298,
+  "total_votes": 1271,
+  "yes_count": 983,
+  "no_count": 287,
   "absent_count": 0,
   "attendance_rate": 0.9992,
-  "partisan_score": 0.689,
-  "party_unity_score": 0.9481,
+  "partisan_score": 0.6882,
+  "party_unity_score": 0.9503,
   "recent_votes": [
     {
       "bill_id": "ocd-bill/1a0c382e-82ba-46ec-89fd-bfe17067fecf",
@@ -94,17 +94,6 @@
       "motion": "CONCURRENCE",
       "yes_total": 203,
       "no_total": 0,
-      "party_majority": "yes"
-    },
-    {
-      "bill_id": "ocd-bill/57884a47-e1de-44bf-8c13-140d8456dada",
-      "bill_identifier": "HB 369",
-      "bill_title": "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in land banks, further providing for definitions.",
-      "vote": "yes",
-      "date": "2026-10-21T20:17:00+00:00",
-      "motion": "CONCURRENCE",
-      "yes_total": 192,
-      "no_total": 11,
       "party_majority": "yes"
     },
     {
@@ -226,6 +215,17 @@
       "motion": "House Resolution 650",
       "yes_total": 200,
       "no_total": 3,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/a0d4990c-08d0-4607-9f67-efa3864cada7",
+      "bill_identifier": "HR 648",
+      "bill_title": "A Resolution recognizing the month of January 2027 as \"National Blood Donor Month\" in Pennsylvania.",
+      "vote": "yes",
+      "date": "2026-10-21T18:47:00+00:00",
+      "motion": "House Resolution 648",
+      "yes_total": 202,
+      "no_total": 1,
       "party_majority": "yes"
     }
   ]
