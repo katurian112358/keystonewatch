@@ -1,12 +1,12 @@
 {
   "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-  "total_votes": 1271,
-  "yes_count": 983,
-  "no_count": 287,
+  "total_votes": 1229,
+  "yes_count": 954,
+  "no_count": 274,
   "absent_count": 0,
   "attendance_rate": 0.9992,
-  "partisan_score": 0.6882,
-  "party_unity_score": 0.9503,
+  "partisan_score": 0.6914,
+  "party_unity_score": 0.9511,
   "recent_votes": [
     {
       "bill_id": "ocd-bill/1a0c382e-82ba-46ec-89fd-bfe17067fecf",
@@ -119,28 +119,6 @@
       "party_majority": "yes"
     },
     {
-      "bill_id": "ocd-bill/f682eefa-0e08-429a-8a44-c6fe31e01a4d",
-      "bill_identifier": "HB 1123",
-      "bill_title": "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in casualty insurance, further providing for coverage for colorectal cancer screening.",
-      "vote": "yes",
-      "date": "2026-10-21T19:14:00+00:00",
-      "motion": "CONCURRENCE",
-      "yes_total": 187,
-      "no_total": 16,
-      "party_majority": "yes"
-    },
-    {
-      "bill_id": "ocd-bill/e77ba130-bec5-4d1a-823d-e618acbaab6f",
-      "bill_identifier": "HB 1961",
-      "bill_title": "An Act authorizing the Commonwealth of Pennsylvania to join the PA Licensure Compact; providing for the form of the compact; and imposing additional powers and duties on the Governor, the Secretary of the Commonwealth and the PA Licensure Compact.",
-      "vote": "yes",
-      "date": "2026-10-21T19:11:00+00:00",
-      "motion": "CONCURRENCE",
-      "yes_total": 203,
-      "no_total": 0,
-      "party_majority": "yes"
-    },
-    {
       "bill_id": "ocd-bill/3f084599-49a4-419a-9097-40cffb8f77cb",
       "bill_identifier": "HR 563",
       "bill_title": "A Resolution directing the Joint State Government Commission to conduct a study and issue a report on the impact driverless vehicles have on safety and the workforce.",
@@ -226,6 +204,28 @@
       "motion": "House Resolution 648",
       "yes_total": 202,
       "no_total": 1,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/92cdfcc3-6abf-41f3-b725-2751dc09dfb2",
+      "bill_identifier": "HR 641",
+      "bill_title": "A Resolution designating November 8, 2026, as \"Frank and Athena Sarris Day\" in Pennsylvania.",
+      "vote": "yes",
+      "date": "2026-10-21T18:46:00+00:00",
+      "motion": "House Resolution 641",
+      "yes_total": 202,
+      "no_total": 1,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/7070e276-fe7b-42bf-a20b-07188e8eb9b9",
+      "bill_identifier": "HR 617",
+      "bill_title": "A Resolution designating the month of October 2026 as \"National Pedestrian Safety Month\" in Pennsylvania.",
+      "vote": "yes",
+      "date": "2026-10-21T18:44:00+00:00",
+      "motion": "House Resolution 617",
+      "yes_total": 201,
+      "no_total": 2,
       "party_majority": "yes"
     }
   ]
