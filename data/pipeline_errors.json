@@ -1,135 +1,99 @@
 [
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/e00e0f63-7058-46a4-8b63-f31dc804c614",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repannflood.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:03:18.006973"
-  },
-  {
-    "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e12dc574-f19b-4c9c-9a30-42b68371ea4a",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:03:37.134722"
+    "timestamp": "2026-12-16T02:45:45.845846"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:03:41.449676"
+    "timestamp": "2026-12-16T02:45:54.560006"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
+    "error": "pahouse scrape: no NewsRelease links found",
+    "timestamp": "2026-12-16T02:45:59.577863"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:04:10.252950"
+    "timestamp": "2026-12-16T02:46:27.464809"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/bb324f66-3a5c-4e90-9c75-d142cce81c92",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-15T03:04:14.840952"
+    "timestamp": "2026-12-16T02:46:35.234509"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
     "error": "429 Client Error: Too Many Requests for url: https://www.repdavidrowe.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:04:42.423463"
+    "timestamp": "2026-12-16T02:47:10.440137"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:04:53.190782"
+    "timestamp": "2026-12-16T02:47:25.027348"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/875b1add-2803-4cc3-964b-0e351ed6ca1c",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:04:58.532791"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/b7373c43-580b-4044-a405-054073ac687b",
-    "error": "429 Client Error: Too Many Requests for url: https://repweaknecht.com/",
-    "timestamp": "2026-12-15T03:05:01.866472"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/e396f514-a357-404f-bdb9-1ba33d97d0a7",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repflick.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:05:23.477588"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/96cbec5b-b9a4-4325-8346-bd4d08d87237",
-    "error": "429 Client Error: Too Many Requests for url: https://repwalsh.com/",
-    "timestamp": "2026-12-15T03:05:24.094738"
+    "timestamp": "2026-12-16T02:47:31.508221"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/0df3f8d5-b6df-4cd8-a2c7-1dee651e60a8",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:05:41.901163"
+    "timestamp": "2026-12-16T02:48:28.692629"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/00e98952-3983-44cd-aeca-09fb6cd84f3d",
     "error": "404 Client Error: Not Found for url: https://senatorpicozzi.com/InTheNews/",
-    "timestamp": "2026-12-15T03:06:06.856444"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/dcd0037e-7833-416d-9523-5f25802bd43a",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repgreiner.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:06:35.179864"
+    "timestamp": "2026-12-16T02:49:02.173204"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:07:21.682103"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/93435394-e853-45f2-9e88-65399b3f9042",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repwhite.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:07:23.254664"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/171af8ac-41e0-4047-be38-654cc912053b",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repcauser.com/",
-    "timestamp": "2026-12-15T03:07:23.899569"
+    "timestamp": "2026-12-16T02:51:08.206989"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:07:37.967509"
+    "timestamp": "2026-12-16T02:51:24.537465"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/f5b2ec4d-1d69-483a-a6ec-143d50ad395b",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-15T03:07:48.461727"
+    "timestamp": "2026-12-16T02:51:39.575533"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/69faf85a-c63c-4d75-9801-047fffddf228",
     "error": "no website URL",
-    "timestamp": "2026-12-15T03:08:31.438892"
+    "timestamp": "2026-12-16T02:52:47.721966"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de68158e-3cc9-4651-b3a1-71f5e77b7dab",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-15T03:09:16.816320"
+    "timestamp": "2026-12-16T02:53:34.653493"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/bda0ab75-036f-49bd-9dd5-cfc9c55eec02",
     "error": "429 Client Error: Too Many Requests for url: https://www.repmehaffie.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-15T03:09:30.085108"
+    "timestamp": "2026-12-16T02:53:55.209911"
   },
   {
     "step": "summarize_releases",
