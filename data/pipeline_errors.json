@@ -1,129 +1,195 @@
 [
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/e00e0f63-7058-46a4-8b63-f31dc804c614",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repannflood.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-16T17:43:54.296840"
+    "legislator_id": "ocd-person/0d86d77b-ff68-4182-be53-09ff196b8174",
+    "error": "HTTPSConnectionPool(host='www.repkuzma.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T13:56:24.115709"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e12dc574-f19b-4c9c-9a30-42b68371ea4a",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:44:15.125446"
+    "timestamp": "2026-12-17T13:56:44.809556"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:44:22.000824"
+    "timestamp": "2026-12-17T13:56:48.440828"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-16T17:44:24.906693"
+    "timestamp": "2026-12-17T13:56:51.230128"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:44:46.400096"
+    "timestamp": "2026-12-17T13:57:12.248984"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/bb324f66-3a5c-4e90-9c75-d142cce81c92",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-16T17:44:50.100220"
+    "timestamp": "2026-12-17T13:57:15.780149"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/70d0ff46-746e-47a0-8c5f-cbe73dbf72ce",
+    "error": "HTTPSConnectionPool(host='www.repkephart.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T13:57:38.675883"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
     "error": "429 Client Error: Too Many Requests for url: https://www.repdavidrowe.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-16T17:45:16.955384"
+    "timestamp": "2026-12-17T13:58:04.617614"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:45:26.052710"
+    "timestamp": "2026-12-17T13:58:21.270410"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/875b1add-2803-4cc3-964b-0e351ed6ca1c",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:45:31.769231"
+    "timestamp": "2026-12-17T13:58:29.195777"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/b7373c43-580b-4044-a405-054073ac687b",
     "error": "429 Client Error: Too Many Requests for url: https://repweaknecht.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-16T17:45:34.465570"
+    "timestamp": "2026-12-17T13:58:31.849156"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e396f514-a357-404f-bdb9-1ba33d97d0a7",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repflick.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-16T17:45:58.673247"
-  },
-  {
-    "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/96cbec5b-b9a4-4325-8346-bd4d08d87237",
-    "error": "429 Client Error: Too Many Requests for url: https://repwalsh.com/",
-    "timestamp": "2026-12-16T17:45:59.325243"
+    "error": "429 Client Error: Too Many Requests for url: https://www.repflick.com/",
+    "timestamp": "2026-12-17T13:58:49.937623"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/0df3f8d5-b6df-4cd8-a2c7-1dee651e60a8",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:46:14.177063"
+    "timestamp": "2026-12-17T13:59:08.571066"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/6ae972c8-aff3-4886-a7d7-bd2cc5e40a38",
+    "error": "HTTPSConnectionPool(host='www.repjillcooper.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T13:59:35.942908"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/6e7b8baa-4fa3-404e-b8f8-bab3077221b7",
+    "error": "HTTPSConnectionPool(host='www.repstehr.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:00:08.803783"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/00e98952-3983-44cd-aeca-09fb6cd84f3d",
     "error": "404 Client Error: Not Found for url: https://senatorpicozzi.com/InTheNews/",
-    "timestamp": "2026-12-16T17:46:41.589680"
+    "timestamp": "2026-12-17T14:00:19.847271"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b6a10f6b-3f2e-42df-adf9-7184222af2c2",
+    "error": "HTTPSConnectionPool(host='www.repschlegel.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:00:48.180069"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/fbb14b8a-8940-4679-9ed8-3ec48096a3a2",
+    "error": "HTTPSConnectionPool(host='www.repkail.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:01:13.264142"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/dcd0037e-7833-416d-9523-5f25802bd43a",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repgreiner.com/NewsGroup/Press-Releases",
+    "timestamp": "2026-12-17T14:01:24.847216"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/5a5a7a42-bc5e-4a07-aee1-d1a01e810385",
+    "error": "HTTPSConnectionPool(host='www.kerrybenninghoff.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:01:45.439919"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:48:14.823715"
+    "timestamp": "2026-12-17T14:02:29.663412"
   },
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/93435394-e853-45f2-9e88-65399b3f9042",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repwhite.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-16T17:48:16.789279"
+    "legislator_id": "ocd-person/171af8ac-41e0-4047-be38-654cc912053b",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repcauser.com/NewsGroup/Press-Releases",
+    "timestamp": "2026-12-17T14:02:34.542861"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:48:27.132371"
+    "timestamp": "2026-12-17T14:02:42.505513"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ef4ff98e-baba-4655-b24f-66ec5933fcb0",
+    "error": "HTTPSConnectionPool(host='www.repstender.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:03:06.047583"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/f5b2ec4d-1d69-483a-a6ec-143d50ad395b",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-16T17:48:41.627522"
+    "timestamp": "2026-12-17T14:03:12.685157"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/c5e053dd-a874-4a51-a071-661a20db33ab",
+    "error": "HTTPSConnectionPool(host='www.repmihalek.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:03:42.126063"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ff2471f3-f3ff-4a46-8ca7-be5094f0dfdc",
+    "error": "HTTPSConnectionPool(host='www.repirvin.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:04:33.713525"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/69faf85a-c63c-4d75-9801-047fffddf228",
     "error": "no website URL",
-    "timestamp": "2026-12-16T17:49:27.881522"
+    "timestamp": "2026-12-17T14:04:38.681162"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de68158e-3cc9-4651-b3a1-71f5e77b7dab",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-16T17:50:08.418740"
+    "timestamp": "2026-12-17T14:05:12.461576"
   },
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repwoods.com/",
-    "timestamp": "2026-12-16T17:50:21.844714"
+    "legislator_id": "ocd-person/8e174923-d514-4240-b6cd-cbb7927410ba",
+    "error": "429 Client Error: Too Many Requests for url: https://www.reppickett.com/NewsGroup/Press-Releases",
+    "timestamp": "2026-12-17T14:05:21.947087"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/bda0ab75-036f-49bd-9dd5-cfc9c55eec02",
+    "error": "429 Client Error: Too Many Requests for url: https://www.repmehaffie.com/NewsGroup/Press-Releases",
+    "timestamp": "2026-12-17T14:05:26.104793"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/1300735f-1441-4861-b20f-c1fa3e222c08",
+    "error": "HTTPSConnectionPool(host='www.repwendyfink.com', port=443): Read timed out. (read timeout=20)",
+    "timestamp": "2026-12-17T14:06:00.028763"
   },
   {
     "step": "summarize_releases",
