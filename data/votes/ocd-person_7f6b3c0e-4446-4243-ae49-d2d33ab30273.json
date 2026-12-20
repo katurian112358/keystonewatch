@@ -1,12 +1,12 @@
 {
   "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-  "total_votes": 1004,
-  "yes_count": 802,
-  "no_count": 201,
+  "total_votes": 930,
+  "yes_count": 749,
+  "no_count": 180,
   "absent_count": 0,
-  "attendance_rate": 0.999,
-  "partisan_score": 0.7139,
-  "party_unity_score": 0.9561,
+  "attendance_rate": 0.9989,
+  "partisan_score": 0.7298,
+  "party_unity_score": 0.958,
   "recent_votes": [
     {
       "bill_id": "ocd-bill/1a0c382e-82ba-46ec-89fd-bfe17067fecf",
@@ -81,17 +81,6 @@
       "vote": "yes",
       "date": "2026-10-21T20:19:00+00:00",
       "motion": "CONCURRENCE",
-      "yes_total": 203,
-      "no_total": 0,
-      "party_majority": "yes"
-    },
-    {
-      "bill_id": "ocd-bill/782661e4-f96e-407e-b21e-1cdd79d4cda2",
-      "bill_identifier": "SB 1431",
-      "bill_title": "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in Pennsylvania Game Commission, further providing for Game Commission officers and employees; and, in enforcement, further providing for powers and duties of enforcement officers.",
-      "vote": "yes",
-      "date": "2026-10-21T19:19:00+00:00",
-      "motion": "FINAL PASSAGE",
       "yes_total": 203,
       "no_total": 0,
       "party_majority": "yes"
@@ -226,6 +215,17 @@
       "motion": "House Resolution 532",
       "yes_total": 201,
       "no_total": 2,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/345f887a-3dba-43b0-954c-2df5f83911f8",
+      "bill_identifier": "HR 138",
+      "bill_title": "A Resolution directing the Joint State Government Commission to conduct a study on the state of civic education in Pennsylvania and develop recommendations on cost-efficient, feasible steps that the Commonwealth can adopt to increase the accessibility and quality of civic education opportunities for students.",
+      "vote": "yes",
+      "date": "2026-10-21T18:38:00+00:00",
+      "motion": "House Resolution 138",
+      "yes_total": 197,
+      "no_total": 6,
       "party_majority": "yes"
     }
   ]
