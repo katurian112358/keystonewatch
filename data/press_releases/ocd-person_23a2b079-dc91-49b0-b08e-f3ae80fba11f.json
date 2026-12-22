@@ -724,5 +724,19 @@
       ],
       "spin_flag": true
     }
+  },
+  {
+    "title": "Emailed Weekly Eblast",
+    "url": "https://www.repfritz.com/NewsGroup/Emailed-Eblasts",
+    "date": "December 14, 2026",
+    "raw_text": "Fritz Joins Bill Package to Address PASSHE Reform Proposals\nDecember 14, 2026\nHARRISBURG – State Rep. Jonathan Fritz (R-Susquehanna/Wayne) is joining a bipartisan group of lawmakers to address the PA State System of Higher Education (PASSHE) chancellor’s recent calls to close Mansfield University in Tioga County.\nContinue Reading",
+    "ai_summary": {
+      "summary": "State Rep. Jonathan Fritz co-sponsored a package of bills aimed at responding to the Pennsylvania State System of Higher Education (PASSHE) chancellor's proposal to close Mansfield University. Fritz joined a bipartisan group of legislators in this effort, though the specific contents of the bills are not described in the release.",
+      "action_type": "bill_introduced",
+      "topics": [
+        "education"
+      ],
+      "spin_flag": false
+    }
   }
 ]
