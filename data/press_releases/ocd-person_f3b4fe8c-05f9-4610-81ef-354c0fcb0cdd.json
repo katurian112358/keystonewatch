@@ -453,7 +453,14 @@
     "url": "https://senatortartaglione.com/senator-tartaglione-calls-for-a-higher-minimum-wage",
     "date": null,
     "raw_text": "Senator Tartaglione Calls for a Higher Minimum Wage\nJune 20, 2026",
-    "ai_summary": null
+    "ai_summary": {
+      "summary": "Senator Tartaglione issued a statement calling for an increase to Pennsylvania's minimum wage. The release does not indicate that any legislation was introduced or passed, only that the senator publicly advocated for a higher minimum wage. No specific dollar amount or bill number is mentioned in the provided text.",
+      "action_type": "statement",
+      "topics": [
+        "economy"
+      ],
+      "spin_flag": false
+    }
   },
   {
     "title": "Senate and House Democrats Call on Senate Republicans to take up House Bill 2189 and Raise Pennsylvania’s Minimum Wage",
