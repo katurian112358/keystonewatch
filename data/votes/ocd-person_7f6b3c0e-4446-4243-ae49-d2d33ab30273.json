@@ -1,12 +1,12 @@
 {
   "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-  "total_votes": 832,
-  "yes_count": 672,
-  "no_count": 159,
+  "total_votes": 826,
+  "yes_count": 668,
+  "no_count": 157,
   "absent_count": 0,
   "attendance_rate": 0.9988,
-  "partisan_score": 0.7353,
-  "party_unity_score": 0.9639,
+  "partisan_score": 0.7358,
+  "party_unity_score": 0.9636,
   "recent_votes": [
     {
       "bill_id": "ocd-bill/1a0c382e-82ba-46ec-89fd-bfe17067fecf",
@@ -61,17 +61,6 @@
       "motion": "MOTION TO SUSPEND RULES",
       "yes_total": 199,
       "no_total": 4,
-      "party_majority": "yes"
-    },
-    {
-      "bill_id": "ocd-bill/2aecb660-0e52-4945-967c-2b1d88f556b1",
-      "bill_identifier": "HB 2443",
-      "bill_title": "An Act providing for Child Victim Recovery Fee; establishing the Child Victim Recovery Fund; and imposing duties on the Pennsylvania Commission on Crime and Delinquency.",
-      "vote": "yes",
-      "date": "2026-10-21T20:22:00+00:00",
-      "motion": "CONCURRENCE",
-      "yes_total": 203,
-      "no_total": 0,
       "party_majority": "yes"
     },
     {
@@ -226,6 +215,17 @@
       "motion": "House Resolution 138",
       "yes_total": 197,
       "no_total": 6,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/6d3ed9f1-867e-48d8-ae43-ba7a76847c5c",
+      "bill_identifier": "HR 660",
+      "bill_title": "A Resolution directing the Joint State Government Commission to conduct a comprehensive study of security at magisterial district courts in this Commonwealth, including an update of prior findings and recommendations, an assessment of current security conditions, practices, incidents and recommendations for minimum security standards and implementation.",
+      "vote": "yes",
+      "date": "2026-10-21T18:36:00+00:00",
+      "motion": "House Resolution 660",
+      "yes_total": 202,
+      "no_total": 1,
       "party_majority": "yes"
     }
   ]
