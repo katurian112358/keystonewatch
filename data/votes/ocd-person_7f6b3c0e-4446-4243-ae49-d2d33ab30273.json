@@ -1,12 +1,12 @@
 {
   "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-  "total_votes": 815,
-  "yes_count": 663,
-  "no_count": 151,
+  "total_votes": 776,
+  "yes_count": 636,
+  "no_count": 139,
   "absent_count": 0,
-  "attendance_rate": 0.9988,
-  "partisan_score": 0.7396,
-  "party_unity_score": 0.9631,
+  "attendance_rate": 0.9987,
+  "partisan_score": 0.7445,
+  "party_unity_score": 0.9652,
   "recent_votes": [
     {
       "bill_id": "ocd-bill/1a0c382e-82ba-46ec-89fd-bfe17067fecf",
@@ -61,17 +61,6 @@
       "motion": "MOTION TO SUSPEND RULES",
       "yes_total": 199,
       "no_total": 4,
-      "party_majority": "yes"
-    },
-    {
-      "bill_id": "ocd-bill/5fd6726e-137c-407d-bb79-7de61d0ea4e5",
-      "bill_identifier": "HB 1098",
-      "bill_title": "An Act amending the act of November 22, 1978 (P.L.1166, No.274), referred to as the Pennsylvania Commission on Crime and Delinquency Law, providing for Investigation and Prosecution of Internet Crimes Against Children Program.",
-      "vote": "yes",
-      "date": "2026-10-21T20:19:00+00:00",
-      "motion": "CONCURRENCE",
-      "yes_total": 203,
-      "no_total": 0,
       "party_majority": "yes"
     },
     {
@@ -226,6 +215,17 @@
       "motion": "House Resolution 660",
       "yes_total": 202,
       "no_total": 1,
+      "party_majority": "yes"
+    },
+    {
+      "bill_id": "ocd-bill/6d3ed9f1-867e-48d8-ae43-ba7a76847c5c",
+      "bill_identifier": "HR 660",
+      "bill_title": "A Resolution directing the Joint State Government Commission to conduct a comprehensive study of security at magisterial district courts in this Commonwealth, including an update of prior findings and recommendations, an assessment of current security conditions, practices, incidents and recommendations for minimum security standards and implementation.",
+      "vote": "yes",
+      "date": "2026-10-21T18:33:00+00:00",
+      "motion": "MOTION TO SUSPEND RULES",
+      "yes_total": 185,
+      "no_total": 18,
       "party_majority": "yes"
     }
   ]
