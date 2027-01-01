@@ -1,117 +1,537 @@
 [
   {
     "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/844f3ed7-03df-420f-81bd-3f547c12e61e",
+    "error": "HTTPSConnectionPool(host='www.repbernstine.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repbernstine.com', port=443): Failed to resolve 'www.repbernstine.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:30:55.563947"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/db196239-5fca-4218-82ee-ce1f6cf03ec4",
+    "error": "HTTPSConnectionPool(host='www.repabbymajor.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repabbymajor.com', port=443): Failed to resolve 'www.repabbymajor.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:31:06.089943"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/be809fa5-6ef4-4071-bb94-ed10fb051f69",
+    "error": "HTTPSConnectionPool(host='www.repryncavage.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repryncavage.com', port=443): Failed to resolve 'www.repryncavage.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:31:16.098971"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/23f12d9a-928a-445e-abbe-4976cb082809",
+    "error": "HTTPSConnectionPool(host='www.repverobish.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repverobish.com', port=443): Failed to resolve 'www.repverobish.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:31:25.912219"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/0d86d77b-ff68-4182-be53-09ff196b8174",
+    "error": "HTTPSConnectionPool(host='www.repkuzma.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repkuzma.com', port=443): Failed to resolve 'www.repkuzma.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:31:36.454748"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/e00e0f63-7058-46a4-8b63-f31dc804c614",
+    "error": "HTTPSConnectionPool(host='www.repannflood.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repannflood.com', port=443): Failed to resolve 'www.repannflood.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:31:46.808859"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/48c5b966-eef2-456a-8ca0-f47d584e7883",
+    "error": "HTTPSConnectionPool(host='www.repgleim.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repgleim.com', port=443): Failed to resolve 'www.repgleim.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:32:00.863511"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/4e3f8814-ae6e-4d67-9a0f-8b2c9c5a7d74",
+    "error": "HTTPSConnectionPool(host='www.rephumble.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rephumble.com', port=443): Failed to resolve 'www.rephumble.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:32:11.382522"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/979ea568-4c43-41bd-ba1e-4c2da172bb82",
+    "error": "HTTPSConnectionPool(host='www.reproae.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reproae.com', port=443): Failed to resolve 'www.reproae.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:32:30.808971"
+  },
+  {
+    "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e12dc574-f19b-4c9c-9a30-42b68371ea4a",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:01:33.889700"
+    "timestamp": "2027-01-01T15:32:32.805442"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ac7d02d3-9bb7-4cc1-8cee-4283094fe604",
+    "error": "HTTPSConnectionPool(host='www.repsmith.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repsmith.com', port=443): Failed to resolve 'www.repsmith.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:32:40.888148"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:01:38.594575"
+    "timestamp": "2027-01-01T15:32:41.388509"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-31T15:01:42.271175"
+    "timestamp": "2027-01-01T15:32:45.193789"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/462fc474-e481-436e-b47a-7bbde2de3e3a",
+    "error": "HTTPSConnectionPool(host='www.repmetzgar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmetzgar.com', port=443): Failed to resolve 'www.repmetzgar.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:32:55.476693"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/d5bd036c-03f5-4111-b770-15cb2dbe3278",
+    "error": "HTTPSConnectionPool(host='www.repgrimmkrupa.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repgrimmkrupa.com', port=443): Failed to resolve 'www.repgrimmkrupa.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:33:13.654641"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:02:02.981569"
+    "timestamp": "2027-01-01T15:33:18.632379"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/626de4be-b2f3-4a37-bbbc-ede598381d6b",
+    "error": "HTTPSConnectionPool(host='www.repowlett.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repowlett.com', port=443): Failed to resolve 'www.repowlett.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:33:30.919931"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/bb324f66-3a5c-4e90-9c75-d142cce81c92",
     "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-31T15:02:07.136636"
+    "timestamp": "2027-01-01T15:33:31.800831"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/70d0ff46-746e-47a0-8c5f-cbe73dbf72ce",
+    "error": "HTTPSConnectionPool(host='www.repkephart.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repkephart.com', port=443): Failed to resolve 'www.repkephart.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:33:41.666447"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/f4071288-fa18-48bb-99f1-41abd60d215e",
+    "error": "HTTPSConnectionPool(host='www.repmoul.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmoul.com', port=443): Failed to resolve 'www.repmoul.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:33:59.026672"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/d4de5cc2-b3b9-49a0-9f20-62c6f4f6a052",
+    "error": "HTTPSConnectionPool(host='www.repwatro.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwatro.com', port=443): Failed to resolve 'www.repwatro.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:34:08.882255"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/01d50576-8ff0-4a80-9fdd-ab5adf46a6af",
+    "error": "HTTPSConnectionPool(host='www.repnissley.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repnissley.com', port=443): Failed to resolve 'www.repnissley.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:34:29.238254"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/2fbada46-9c48-4be5-a49f-e1ca0af132ed",
+    "error": "HTTPSConnectionPool(host='www.repzimmerman.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repzimmerman.com', port=443): Failed to resolve 'www.repzimmerman.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:34:38.838559"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repdavidrowe.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-31T15:02:42.663937"
+    "error": "HTTPSConnectionPool(host='www.repdavidrowe.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repdavidrowe.com', port=443): Failed to resolve 'www.repdavidrowe.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:34:49.349435"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/885e9a2a-c18b-4f68-b5d0-0b867ec3268d",
+    "error": "HTTPSConnectionPool(host='www.repheffley.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repheffley.com', port=443): Failed to resolve 'www.repheffley.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:35:08.053371"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:02:56.088277"
+    "timestamp": "2027-01-01T15:35:10.750841"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/875b1add-2803-4cc3-964b-0e351ed6ca1c",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:03:01.466138"
+    "timestamp": "2027-01-01T15:35:14.941585"
   },
   {
     "step": "scrape_press_releases",
-    "legislator_id": "ocd-person/b7373c43-580b-4044-a405-054073ac687b",
-    "error": "429 Client Error: Too Many Requests for url: https://repweaknecht.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-31T15:03:04.828400"
+    "legislator_id": "ocd-person/80abce94-a517-4357-a70d-cbc791aa34a1",
+    "error": "HTTPSConnectionPool(host='www.repdavanzo.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repdavanzo.com', port=443): Failed to resolve 'www.repdavanzo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:35:25.458070"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/0910d394-3c42-48ee-aea7-6d4c0c144130",
+    "error": "HTTPSConnectionPool(host='www.repnelson.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repnelson.com', port=443): Failed to resolve 'www.repnelson.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:35:35.980869"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/abca93cc-5058-473c-93bc-c8e099c7fa20",
+    "error": "HTTPSConnectionPool(host='www.reprader.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reprader.com', port=443): Failed to resolve 'www.reprader.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:35:59.259218"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/4657c161-af68-44a8-bd60-8b8e88e702d1",
+    "error": "HTTPSConnectionPool(host='www.repbanta.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repbanta.com', port=443): Failed to resolve 'www.repbanta.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:36:11.352964"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/82938e14-97ce-44f0-942f-5bd2d7c532ba",
+    "error": "HTTPSConnectionPool(host='www.repbarton.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repbarton.com', port=443): Failed to resolve 'www.repbarton.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:36:21.882860"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/e396f514-a357-404f-bdb9-1ba33d97d0a7",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repflick.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-31T15:03:27.377125"
+    "error": "HTTPSConnectionPool(host='www.repflick.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repflick.com', port=443): Failed to resolve 'www.repflick.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:36:32.415548"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/1871b5c7-35c4-4d32-9e09-9febf8ba3f66",
+    "error": "HTTPSConnectionPool(host='www.reportitay.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reportitay.com', port=443): Failed to resolve 'www.reportitay.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:36:46.969220"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/08211014-af0e-4d71-92a7-e0045ba8062a",
+    "error": "HTTPSConnectionPool(host='www.repolsommer.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repolsommer.com', port=443): Failed to resolve 'www.repolsommer.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:36:59.934347"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/0df3f8d5-b6df-4cd8-a2c7-1dee651e60a8",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:03:45.489256"
+    "timestamp": "2027-01-01T15:37:05.364366"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/865dbfc4-e6ec-400e-bd5c-257f9a947519",
+    "error": "HTTPSConnectionPool(host='www.reptopper.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reptopper.com', port=443): Failed to resolve 'www.reptopper.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:37:15.888688"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/6ae972c8-aff3-4886-a7d7-bd2cc5e40a38",
+    "error": "HTTPSConnectionPool(host='www.repjillcooper.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjillcooper.com', port=443): Failed to resolve 'www.repjillcooper.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:37:30.549981"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/343e541b-fbd3-4622-bf42-7843494b1714",
+    "error": "HTTPSConnectionPool(host='www.repjimrigby.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjimrigby.com', port=443): Failed to resolve 'www.repjimrigby.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:37:44.629164"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/4a24dcc2-5619-4bb1-acb3-bf7a7d08e6b1",
+    "error": "HTTPSConnectionPool(host='www.repstruzzi.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repstruzzi.com', port=443): Failed to resolve 'www.repstruzzi.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:37:55.156748"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/6e7b8baa-4fa3-404e-b8f8-bab3077221b7",
+    "error": "HTTPSConnectionPool(host='www.repstehr.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repstehr.com', port=443): Failed to resolve 'www.repstehr.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:38:07.293165"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b698d343-137d-423b-a102-c471f1fd1768",
+    "error": "HTTPSConnectionPool(host='www.repjoed.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjoed.com', port=443): Failed to resolve 'www.repjoed.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:38:17.441073"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
+    "error": "HTTPSConnectionPool(host='www.repjoehamm.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjoehamm.com', port=443): Failed to resolve 'www.repjoehamm.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:38:27.524404"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/8a7494a6-3d82-432b-a5c2-6dc46d192611",
+    "error": "HTTPSConnectionPool(host='www.repjoekerwin.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjoekerwin.com', port=443): Failed to resolve 'www.repjoekerwin.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:38:39.487477"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/00e98952-3983-44cd-aeca-09fb6cd84f3d",
     "error": "404 Client Error: Not Found for url: https://senatorpicozzi.com/InTheNews/",
-    "timestamp": "2026-12-31T15:04:13.074210"
+    "timestamp": "2027-01-01T15:38:42.901030"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b6a10f6b-3f2e-42df-adf9-7184222af2c2",
+    "error": "HTTPSConnectionPool(host='www.repschlegel.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repschlegel.com', port=443): Failed to resolve 'www.repschlegel.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:01.531798"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/23a2b079-dc91-49b0-b08e-f3ae80fba11f",
+    "error": "HTTPSConnectionPool(host='www.repfritz.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repfritz.com', port=443): Failed to resolve 'www.repfritz.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:10.922404"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/fbb14b8a-8940-4679-9ed8-3ec48096a3a2",
+    "error": "HTTPSConnectionPool(host='www.repkail.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repkail.com', port=443): Failed to resolve 'www.repkail.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:20.596465"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/08283fbe-18bc-4daf-972c-617d1e35d746",
+    "error": "HTTPSConnectionPool(host='www.repklunk.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repklunk.com', port=443): Failed to resolve 'www.repklunk.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:38.300441"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/36348b5e-47fe-404a-b6c3-99359115846c",
+    "error": "HTTPSConnectionPool(host='www.reprapp.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reprapp.com', port=443): Failed to resolve 'www.reprapp.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:48.549827"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/dcd0037e-7833-416d-9523-5f25802bd43a",
+    "error": "HTTPSConnectionPool(host='www.repgreiner.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repgreiner.com', port=443): Failed to resolve 'www.repgreiner.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:39:57.888770"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/5a5a7a42-bc5e-4a07-aee1-d1a01e810385",
+    "error": "HTTPSConnectionPool(host='www.kerrybenninghoff.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.kerrybenninghoff.com', port=443): Failed to resolve 'www.kerrybenninghoff.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:40:08.413389"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/f1c8d8ab-0220-4b1e-96d0-6e0ae0b6df87",
+    "error": "HTTPSConnectionPool(host='www.repmarcell.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmarcell.com', port=443): Failed to resolve 'www.repmarcell.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:40:22.402482"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/b29f8685-d054-4c6c-a8ad-d64f80bd840f",
+    "error": "HTTPSConnectionPool(host='www.repjames.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repjames.com', port=443): Failed to resolve 'www.repjames.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:40:43.053137"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/71bb086e-11d9-496d-b274-91d7a8b85eaf",
+    "error": "HTTPSConnectionPool(host='www.reprossi.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reprossi.com', port=443): Failed to resolve 'www.reprossi.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:40:53.574197"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/dc7a449c-43cf-4522-b2a3-efb4707907c4",
+    "error": "HTTPSConnectionPool(host='www.repmustello.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmustello.com', port=443): Failed to resolve 'www.repmustello.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:41:23.570694"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/cd92c819-d5aa-4df3-ba96-2315dbdf4555",
+    "error": "HTTPSConnectionPool(host='www.repgillen.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repgillen.com', port=443): Failed to resolve 'www.repgillen.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:41:41.043420"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:05:43.862910"
+    "timestamp": "2027-01-01T15:41:41.543754"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/68e26db9-10ba-414b-9d06-440dd1fd3f10",
+    "error": "HTTPSConnectionPool(host='www.repmarlabrown.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmarlabrown.com', port=443): Failed to resolve 'www.repmarlabrown.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:41:50.944209"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/93435394-e853-45f2-9e88-65399b3f9042",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repwhite.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-31T15:05:45.983036"
+    "error": "HTTPSConnectionPool(host='www.repwhite.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwhite.com', port=443): Failed to resolve 'www.repwhite.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:42:01.466263"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/171af8ac-41e0-4047-be38-654cc912053b",
+    "error": "HTTPSConnectionPool(host='www.repcauser.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repcauser.com', port=443): Failed to resolve 'www.repcauser.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:42:11.987447"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:05:56.616361"
+    "timestamp": "2027-01-01T15:42:21.571244"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ef4ff98e-baba-4655-b24f-66ec5933fcb0",
+    "error": "HTTPSConnectionPool(host='www.repstender.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repstender.com', port=443): Failed to resolve 'www.repstender.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:42:35.010906"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/32c83f92-2bcc-4c2f-bcd0-8b367af29e28",
+    "error": "HTTPSConnectionPool(host='www.repmikearmanini.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmikearmanini.com', port=443): Failed to resolve 'www.repmikearmanini.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:42:47.409980"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ce5d2c01-e29c-4eac-b06b-208d8c302dff",
+    "error": "HTTPSConnectionPool(host='www.repmikejones.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmikejones.com', port=443): Failed to resolve 'www.repmikejones.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:42:57.931779"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/f5b2ec4d-1d69-483a-a6ec-143d50ad395b",
-    "error": "generic scrape: no news link found",
-    "timestamp": "2026-12-31T15:06:09.995078"
+    "error": "HTTPSConnectionPool(host='www.repfee.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repfee.com', port=443): Failed to resolve 'www.repfee.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:43:09.820344"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/c5e053dd-a874-4a51-a071-661a20db33ab",
+    "error": "HTTPSConnectionPool(host='www.repmihalek.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmihalek.com', port=443): Failed to resolve 'www.repmihalek.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:43:26.404940"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/af38be09-4e61-4853-8502-e359404e6f31",
+    "error": "HTTPSConnectionPool(host='www.repwoods.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwoods.com', port=443): Failed to resolve 'www.repwoods.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:43:41.953725"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/8f7a2783-e165-4bf2-aead-113d98dd7dd2",
+    "error": "HTTPSConnectionPool(host='www.repwentling.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwentling.com', port=443): Failed to resolve 'www.repwentling.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:43:51.953297"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/eb33e206-fb08-40bc-8b9b-1d9a72fcb8fc",
+    "error": "HTTPSConnectionPool(host='www.repperrystambaugh.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repperrystambaugh.com', port=443): Failed to resolve 'www.repperrystambaugh.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:44:12.364614"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/ff2471f3-f3ff-4a46-8ca7-be5094f0dfdc",
+    "error": "HTTPSConnectionPool(host='www.repirvin.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repirvin.com', port=443): Failed to resolve 'www.repirvin.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:44:29.052042"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/17e1e676-8e83-4883-8cf5-4c8ddcce076e",
+    "error": "HTTPSConnectionPool(host='www.repkauffman.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repkauffman.com', port=443): Failed to resolve 'www.repkauffman.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:44:39.485339"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/1d775faf-9231-420a-b62e-979bb6a1fc78",
+    "error": "HTTPSConnectionPool(host='www.repleadbeter.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repleadbeter.com', port=443): Failed to resolve 'www.repleadbeter.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:44:50.435143"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/69faf85a-c63c-4d75-9801-047fffddf228",
     "error": "no website URL",
-    "timestamp": "2026-12-31T15:07:03.426589"
+    "timestamp": "2027-01-01T15:44:50.935454"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/5348e28d-bbbe-493f-8f77-a509cb315abe",
+    "error": "HTTPSConnectionPool(host='www.repdiamond.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repdiamond.com', port=443): Failed to resolve 'www.repdiamond.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:44:59.936622"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/0d747b7a-0a5a-42cf-8bb6-1eb0fa69090f",
+    "error": "HTTPSConnectionPool(host='www.repwarner.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwarner.com', port=443): Failed to resolve 'www.repwarner.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:45:12.338311"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/327f6705-9250-4f8c-aa01-0c7bea0c3970",
+    "error": "HTTPSConnectionPool(host='www.reptimko.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reptimko.com', port=443): Failed to resolve 'www.reptimko.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:45:33.825634"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/bccfe530-42ce-47b0-aadf-ae863b37cf9a",
+    "error": "HTTPSConnectionPool(host='www.repstephanie.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repstephanie.com', port=443): Failed to resolve 'www.repstephanie.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:45:43.959897"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/4463dd94-6a9d-41bd-830f-0d03e192f896",
+    "error": "HTTPSConnectionPool(host='www.repmentzer.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmentzer.com', port=443): Failed to resolve 'www.repmentzer.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:45:56.386110"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/932682ef-c7da-4383-8c50-58879fba0ca6",
+    "error": "HTTPSConnectionPool(host='www.repkutz.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repkutz.com', port=443): Failed to resolve 'www.repkutz.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:46:15.003350"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/105c6361-0cb6-46f4-9222-ff0ffb727d29",
+    "error": "HTTPSConnectionPool(host='www.repbonner.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repbonner.com', port=443): Failed to resolve 'www.repbonner.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:46:25.511488"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/de68158e-3cc9-4651-b3a1-71f5e77b7dab",
     "error": "pahouse scrape: no NewsRelease links found",
-    "timestamp": "2026-12-31T15:08:01.327100"
+    "timestamp": "2027-01-01T15:46:27.176612"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/2c5551d6-71a8-4099-b1a4-a30721320869",
+    "error": "HTTPSConnectionPool(host='www.reponeal.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reponeal.com', port=443): Failed to resolve 'www.reponeal.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:46:44.421288"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/686cdc9c-8133-4c1b-a7f0-34b420884559",
+    "error": "HTTPSConnectionPool(host='www.reptimtwardzik.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reptimtwardzik.com', port=443): Failed to resolve 'www.reptimtwardzik.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:46:54.261290"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/8e174923-d514-4240-b6cd-cbb7927410ba",
+    "error": "HTTPSConnectionPool(host='www.reppickett.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reppickett.com', port=443): Failed to resolve 'www.reppickett.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:47:06.218754"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
+    "error": "HTTPSConnectionPool(host='www.reptomjones.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.reptomjones.com', port=443): Failed to resolve 'www.reptomjones.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:47:17.487142"
   },
   {
     "step": "scrape_press_releases",
     "legislator_id": "ocd-person/bda0ab75-036f-49bd-9dd5-cfc9c55eec02",
-    "error": "429 Client Error: Too Many Requests for url: https://www.repmehaffie.com/NewsGroup/Press-Releases",
-    "timestamp": "2026-12-31T15:08:18.611954"
+    "error": "HTTPSConnectionPool(host='www.repmehaffie.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmehaffie.com', port=443): Failed to resolve 'www.repmehaffie.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:47:28.012874"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/1300735f-1441-4861-b20f-c1fa3e222c08",
+    "error": "HTTPSConnectionPool(host='www.repwendyfink.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repwendyfink.com', port=443): Failed to resolve 'www.repwendyfink.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:47:53.568051"
+  },
+  {
+    "step": "scrape_press_releases",
+    "legislator_id": "ocd-person/c3b27985-614c-434d-b3c0-3e032fad4d6c",
+    "error": "HTTPSConnectionPool(host='www.repmako.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.repmako.com', port=443): Failed to resolve 'www.repmako.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "timestamp": "2027-01-01T15:48:03.437934"
   },
   {
     "step": "summarize_releases",
